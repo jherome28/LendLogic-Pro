@@ -1,0 +1,18 @@
+{
+  "short_name": "PawnPro",
+  "name": "LendLogic Pro",
+  "description": "An intuitive local pawn calculator with real-time precious metals spot pricing.",
+  "icons": [
+    {
+      "src": "/pwa-icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#6366f1",
+  "display": "standalone",
+  "orientation": "portrait"
+}

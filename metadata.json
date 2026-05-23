@@ -1,0 +1,6 @@
+{
+  "name": "Pawn Buyback & Spot Calculator",
+  "description": "An intuitive local pawn calculator for instant buyback and repawn amount calculations paired with real-time precious metals spot pricing per gram.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
